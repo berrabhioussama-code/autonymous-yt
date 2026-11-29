@@ -14,7 +14,7 @@
 === OWNER NOTES ===
 
 === LESSONS ===
-// updated: 2026-11-28T14:18:23Z
+// updated: 2026-11-29T14:21:33Z
 - Focus video topics exclusively on unspoken social rules in elevators, waiting rooms, and public spaces, which average over 30 views per day.
 - Center scenes on acute public social panic, eye contact avoidance, and physical stumbles rather than solo activities or private routines.
 - Pair hyper-dramatic terms like Emotional Warfare, Existential Dread, and Total Chaos with mundane public situations in video titles.
@@ -211,3 +211,13 @@ title: The Public Escalator Handrail Gap Panic #shorts
 angle: awkward social situations everyone secretly pretends are normal
 hook: MISSING THE RUBBER ESCALATOR HANDRAIL IS TOTAL SOUL DEATH?!
 lines: MISSING THE RUBBER ESCALATOR HANDRAIL IS TOTAL SOUL DEATH?! | You reach out blindly... [pause] AND YOUR HAND GRABS THIN AIR! | Now you are standing frozen like a rigid wooden statue! [groans] | Do you lunge backward to catch it?! [sigh] YOU WILL LOOK INSANE! | Every single human behind you is judging your terrible balance! [screams] | You reach the top and stumble off like a newborn giraffe! [pause] | Subscribe right now, or I will reverse every escalator on Earth! [laughs]
+
+--- video
+created: 2026-11-29T14:25:23Z
+id: me01UTip_A8
+publish: 2026-11-29T15:00:00Z
+when: 2026-11-29 16:00 (Africa/Tunis)
+title: Walking The Wrong Way Is Emotional Warfare #shorts
+angle: embarrassing micro-moments we all experience in public
+hook: WALKING THE WRONG DIRECTION IN PUBLIC IS TOTAL EXISTENTIAL DREAD?! [screams]
+lines: WALKING THE WRONG DIRECTION IN PUBLIC IS TOTAL EXISTENTIAL DREAD?! [screams] | You realize your mistake... [pause] BUT YOU CANNOT JUST TURN AROUND! [groans] | So you pull out your phone and stare at a blank screen! [sigh] | Pretending you just received a vital emergency text message! [screams] | You tap your pockets... [pause] AND DO A DRAMATIC AGONY PANTOMIME! [groans] | Then you finally pivot 180 degrees like a broken robot! [sigh] | Everyone saw your pathetic fake phone cover-up story! [laughs] | Subscribe right now... [pause] or I will make you walk backwards forever! [laughs]
