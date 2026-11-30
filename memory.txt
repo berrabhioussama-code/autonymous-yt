@@ -14,7 +14,7 @@
 === OWNER NOTES ===
 
 === LESSONS ===
-// updated: 2026-11-29T14:21:33Z
+// updated: 2026-11-30T17:02:42Z
 - Focus video topics exclusively on unspoken social rules in elevators, waiting rooms, and public spaces, which average over 30 views per day.
 - Center scenes on acute public social panic, eye contact avoidance, and physical stumbles rather than solo activities or private routines.
 - Pair hyper-dramatic terms like Emotional Warfare, Existential Dread, and Total Chaos with mundane public situations in video titles.
@@ -221,3 +221,13 @@ title: Walking The Wrong Way Is Emotional Warfare #shorts
 angle: embarrassing micro-moments we all experience in public
 hook: WALKING THE WRONG DIRECTION IN PUBLIC IS TOTAL EXISTENTIAL DREAD?! [screams]
 lines: WALKING THE WRONG DIRECTION IN PUBLIC IS TOTAL EXISTENTIAL DREAD?! [screams] | You realize your mistake... [pause] BUT YOU CANNOT JUST TURN AROUND! [groans] | So you pull out your phone and stare at a blank screen! [sigh] | Pretending you just received a vital emergency text message! [screams] | You tap your pockets... [pause] AND DO A DRAMATIC AGONY PANTOMIME! [groans] | Then you finally pivot 180 degrees like a broken robot! [sigh] | Everyone saw your pathetic fake phone cover-up story! [laughs] | Subscribe right now... [pause] or I will make you walk backwards forever! [laughs]
+
+--- video
+created: 2026-11-30T17:04:10Z
+id: hdEI7Ml5dmo
+publish: 2026-12-01T07:00:00Z
+when: 2026-12-01 08:00 (Africa/Tunis)
+title: The Public Waiting Room Chair Shuffle #shorts
+angle: unspoken rules of elevators, hallways, and waiting rooms
+hook: CHOOSING A SEAT IN A CROWDED WAITING ROOM IS PURE PSYCHOLOGICAL TORTURE?!
+lines: CHOOSING A SEAT IN A CROWDED WAITING ROOM IS PURE PSYCHOLOGICAL TORTURE?! | You scan the room... [pause] avoiding all eye contact like a tactical sniper! [sigh] | Do you sit right next to a stranger?! [screams] YOU ARE AN ABSOLUTE MONSTER! | Or do you take the corner seat... [groans] trapping yourself in the ultimate corner cage?! | Now someone new enters... [pause] AND THEY SIT DIRECTLY ACROSS FROM YOU STARING INTO YOUR SOUL! [screams] | Why do waiting rooms force humans to play silent staring chess?! [sigh] | Subscribe right now... [pause] or I will fill every waiting room with musical chairs! [laughs]
