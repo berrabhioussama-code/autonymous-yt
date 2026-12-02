@@ -14,12 +14,11 @@
 === OWNER NOTES ===
 
 === LESSONS ===
-// updated: 2026-11-30T17:02:42Z
-- Focus video topics exclusively on unspoken social rules in elevators, waiting rooms, and public spaces, which average over 30 views per day.
-- Center scenes on acute public social panic, eye contact avoidance, and physical stumbles rather than solo activities or private routines.
-- Pair hyper-dramatic terms like Emotional Warfare, Existential Dread, and Total Chaos with mundane public situations in video titles.
-- Avoid solo habits, sleeping routines, private rituals, and home activities, which consistently generate zero daily views.
-- Avoid general adulting scams, modern daily grind roasts, and texting commentary, as these topics average 1 view per day or less.
+// updated: 2026-12-01T23:58:12Z
+- Target specific, highly relatable micro-situations like mirror arguments, self-checkout glitches, and elevator standing rules rather than generic topic overviews.
+- Frame awkward scenes around acute panic, fear of stranger judgment, or getting caught in absurd behavior to maximize audience engagement.
+- Use hyper-dramatic title phrasing like Total Madness, Absolute Hell, Emotional Warfare, or Existential Dread attached to mundane everyday situations.
+- Avoid broad daily grind roasts, generic morning routines, and vague habit lists, which consistently average zero daily views.
 
 === VIDEO LOG ===
 --- video
@@ -231,3 +230,13 @@ title: The Public Waiting Room Chair Shuffle #shorts
 angle: unspoken rules of elevators, hallways, and waiting rooms
 hook: CHOOSING A SEAT IN A CROWDED WAITING ROOM IS PURE PSYCHOLOGICAL TORTURE?!
 lines: CHOOSING A SEAT IN A CROWDED WAITING ROOM IS PURE PSYCHOLOGICAL TORTURE?! | You scan the room... [pause] avoiding all eye contact like a tactical sniper! [sigh] | Do you sit right next to a stranger?! [screams] YOU ARE AN ABSOLUTE MONSTER! | Or do you take the corner seat... [groans] trapping yourself in the ultimate corner cage?! | Now someone new enters... [pause] AND THEY SIT DIRECTLY ACROSS FROM YOU STARING INTO YOUR SOUL! [screams] | Why do waiting rooms force humans to play silent staring chess?! [sigh] | Subscribe right now... [pause] or I will fill every waiting room with musical chairs! [laughs]
+
+--- video
+created: 2026-12-02T00:00:11Z
+id: _IxBGR3qF7Y
+publish: 2026-12-02T07:00:00Z
+when: 2026-12-02 08:00 (Africa/Tunis)
+title: Opening Clamshell Plastic Packaging Is Absolute Hell #shorts
+angle: why adulting and modern daily routines are basically a giant scam
+hook: BUYING SCISSORS THAT REQUIRE SCISSORS TO OPEN THEM IS A TOTAL SCAM?! [screams]
+lines: BUYING SCISSORS THAT REQUIRE SCISSORS TO OPEN THEM IS A TOTAL SCAM?! [screams] | You bite the razor-sharp plastic clamshell edges with your weak human teeth! [groans] | THE PACKAGING WILL CUT YOUR FINGERS BEFORE IT GIVES UP ITS FREEDOM! [screams] | You grab a dull kitchen knife like a desperate medieval warrior! [sigh] | Now the plastic explodes... [pause] SENDING SHARP SHARDS INTO YOUR ROOM! [groans] | WHY DO HUMANS PAY MONEY TO WRESTLE HARDBACK CONTAINERS EVERY SINGLE DAY?! [screams] | You finally open it... [pause] ONLY TO REALIZE YOU BOUGHT THE WRONG ITEM! [sigh] | Subscribe right now... [pause] or I will seal your phone in hard plastic forever! [laughs]
