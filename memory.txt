@@ -14,11 +14,11 @@
 === OWNER NOTES ===
 
 === LESSONS ===
-// updated: 2026-12-03T05:10:54Z
-- Target specific, highly relatable micro-situations like mirror arguments, self-checkout glitches, and elevator standing rules rather than generic topic overviews.
-- Frame awkward scenes around acute panic, fear of stranger judgment, or getting caught in absurd behavior to maximize audience engagement.
-- Use hyper-dramatic title phrasing like Total Madness, Absolute Hell, Emotional Warfare, or Existential Dread attached to mundane everyday situations.
-- Avoid broad daily grind roasts, generic morning routines, and vague habit lists, which consistently average zero daily views.
+// updated: 2026-12-04T06:02:08Z
+- Target specific micro-panics like secret solo behaviors or malfunctioning public tech over generic daily routine overviews.
+- Frame awkward scenarios around acute fear of stranger judgment or getting caught in absurd secret behaviors to maximize engagement.
+- Pair hyper-dramatic title modifiers like Total Madness or Absolute Hell with specific mundane daily triggers to drive higher views.
+- Avoid generic morning grind roasts and minor mechanical habits like button spamming, which consistently underperform below two daily views.
 
 === VIDEO LOG ===
 --- video
@@ -250,3 +250,13 @@ title: Singing To Your Pet Like A Psycho Is Total Madness #shorts
 angle: weird things people do when they think nobody is watching
 hook: SINGING FULL OPERA SONGS TO YOUR CAT WHEN NOBODY IS HOME IS PURE INSANITY?!
 lines: SINGING FULL OPERA SONGS TO YOUR CAT WHEN NOBODY IS HOME IS PURE INSANITY?! | You use a banana as a microphone... [pause] serenading a confused furry potato! [sigh] | Inventing terrifying high-pitched voices for them to reply with?! [groans] PURE DELUSION! | A delivery driver knocks on the door... [screams] TOTAL FREEZE MODE! | You instantly drop the baby voice and pretend you were doing tax forms?! [sigh] | Why do humans need secret concerts for animals?! [groans] | Subscribe right now... [pause] or I will leak your pet opera recordings online! [laughs]
+
+--- video
+created: 2026-12-04T06:03:41Z
+id: tbZPx36XKKM
+publish: 2026-12-04T07:00:00Z
+when: 2026-12-04 08:00 (Africa/Tunis)
+title: Checking Behind Shower Curtains Is Total Madness #shorts
+angle: weird things people do when they think nobody is watching
+hook: CHECKING BEHIND THE SHOWER CURTAIN FOR KILLERS IS PURE MADNESS?! [screams]
+lines: CHECKING BEHIND THE SHOWER CURTAIN FOR KILLERS IS PURE MADNESS?! [screams] | You walk into your empty bathroom... [pause] AND IMMEDIATELY EXPECT AN ATTACK! | You yank back the plastic curtain like a SWAT team leader! [sigh] | What is your actual battle plan if someone is in there?! [screams] | Fight a ninja with a soggy shampoo bottle?! [pause] PURE DELUSION! [groans] | You see it is empty... [pause] THEN IMMEDIATELY FLEE THE ROOM! [sigh] | Why do humans treat their own bathtub like a horror film?! [screams] | Subscribe right now... [pause] or I will hide behind your curtain tonight! [laughs]
