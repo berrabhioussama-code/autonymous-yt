@@ -14,12 +14,12 @@
 === OWNER NOTES ===
 
 === LESSONS ===
-// updated: 2026-12-16T01:19:39Z
+// updated: 2026-12-17T11:45:23Z
 - Prioritize private solo habit scripts under weird things people do, alongside adulting scams and awkward social situations which lead channel performance.
 - Focus adulting scam scripts on specific daily packaging and item friction points rather than broad morning routines or furniture assembly.
 - Base awkward social scripts on verbal customer service glitches or small talk dread rather than fumbling checkout cash or silent nodding.
 - Focus elevator and hallway scripts on direct eye contact avoidance interactions rather than studying vents, mirrors, or seating shuffles.
-- Avoid absurd shower thoughts about everyday body maintenance habits like toothbrushing, which average only two views per day.
+- Avoid absurd shower thoughts about everyday body maintenance habits like toothbrushing or coffee drinking, which average very low views per day.
 - Title videos by pairing specific daily friction points with dramatic phrases like Total Madness, Absolute Hell, or Emotional Warfare.
 
 === VIDEO LOG ===
@@ -412,3 +412,13 @@ title: Drinking Boiling Bean Water Is Total Madness #shorts
 angle: absurd shower thoughts about everyday human habits
 hook: DRINKING BOILING HOT BEAN JUICE EVERY SINGLE MORNING IS TOTAL MADNESS?! [screams]
 lines: DRINKING BOILING HOT BEAN JUICE EVERY SINGLE MORNING IS TOTAL MADNESS?! [screams] | You wake up feeling completely dead... [pause] LIKE A FRESHLY DUG UP MUMMY! [groans] | So you burn dirty brown beans... [pause] AND LIQUIDIZE THEM WITH SCALDING WATER! [screams] | You pour dark anxiety fluid down your throat... [pause] JUST TO PANIC FASTER! [sigh] | Your heart starts racing like a sports car... [pause] GOING ABSOLUTELY NOWHERE! [screams] | Now you are trembling violently... [pause] WHILE STARING AT COMPUTER PIXELS! [groans] | Why do humans poison themselves daily... [pause] JUST TO PRETEND THEY ARE AWAKE?! [sigh] | Subscribe right now... [pause] or I will replace all your coffee with hot mud! [laughs]
+
+--- video
+created: 2026-12-17T11:50:06Z
+id: M9sBThgIwHU
+publish: 2026-12-17T15:00:00Z
+when: 2026-12-17 16:00 (Africa/Tunis)
+title: The Five Second Rule Is Total Madness #shorts
+angle: weird things people do when they think nobody is watching
+hook: DROPPING CHIPS ON THE DUSTY FLOOR AND EATING THEM IS TOTAL MADNESS?! [screams]
+lines: DROPPING CHIPS ON THE DUSTY FLOOR AND EATING THEM IS TOTAL MADNESS?! [screams] | The chip hits the dirty rug... [pause] WITH A SOLEMN THUD! [groans] | Do you throw it away?! [screams] NO! YOU INVENT IMAGINARY SCIENCE! [sigh] | You yell FIVE SECONDS... [pause] AS IF BACTERIA RESPECTS COUNTDOWNS! [groans] | You blow off microscopic hair... [pause] AND SHOVE IT IN YOUR MOUTH! [screams] | Now you are digesting carpet fluff... [pause] LIKE A HUMAN VACUUM CLEANER! [sigh] | Why do humans risk biological warfare... [pause] OVER ONE SINGLE DORITO?! [screams] | Subscribe right now... [pause] or I will drop your lunch on carpet forever! [laughs]
