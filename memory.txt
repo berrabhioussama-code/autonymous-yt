@@ -14,8 +14,8 @@
 === OWNER NOTES ===
 
 === LESSONS ===
-// updated: 2026-12-20T10:55:15Z
-- Prioritize 'weird things people do when they think nobody is watching', focusing on private solo domestic habits which generate the highest average views.
+// updated: 2026-12-21T13:08:45Z
+- Prioritize 'weird things people do when they think nobody is watching', focusing on private solo domestic habits like refrigerators and mirrors, which generate the highest average views.
 - Focus adulting scam scripts on high-friction rigid packaging rather than thin wraps, foil seals, or furniture assembly.
 - Base awkward social scripts on verbal customer service glitches rather than silent physical gestures, nods, or checkout actions.
 - Limit spatial anxiety scripts to enclosed elevator encounters rather than open hallway walks or waiting rooms, which consistently stall at zero views.
@@ -492,3 +492,13 @@ title: Staring Into The Microwave Countdown Is Total Madness #shorts
 angle: weird things people do when they think nobody is watching
 hook: STARING AT A MICROWAVE TIMER DOWN TO ZERO IS TOTAL MADNESS?! [screams]
 lines: STARING AT A MICROWAVE TIMER DOWN TO ZERO IS TOTAL MADNESS?! [screams] | You stand frozen in the dark... [pause] WAITING FOR BURRITO DOOM! [groans] | Your face is three inches from hot glass... [pause] LIKE A CRAZED ALIEN! [screams] | You refuse to blink... [pause] AS IF ONE SECOND MATTERS TO YOUR SNACK! [sigh] | Then you slam the stop button at one left... [pause] TO BEAT THE BEEP! [groans] | Why do humans treat kitchen appliances... [pause] LIKE NUCLEAR WEAPONS?! [screams] | Subscribe right now... [pause] or I will microwave your phone until it melts! [laughs]
+
+--- video
+created: 2026-12-21T13:11:46Z
+id: B8dToaLOzNY
+publish: 2026-12-21T15:00:00Z
+when: 2026-12-21 16:00 (Africa/Tunis)
+title: Staring At The Toaster Slot Is Total Madness #shorts
+angle: absurd shower thoughts about everyday human habits
+hook: STARING INTO A TOASTER SLOT WAITING FOR BREAD IS TOTAL MADNESS?! [screams]
+lines: STARING INTO A TOASTER SLOT WAITING FOR BREAD IS TOTAL MADNESS?! [screams] | You stand frozen... [pause] STARING AT EMPTY METAL HOLES! [groans] | Are you expecting a magic show?! [screams] IT IS JUST DRY CARBOHYDRATES! [sigh] | You lean in closer... [pause] LIKE A DERANGED GREMLIN! [groans] | Then it explodes upward... [pause] AND YOU JUMP THREE FEET IN TERROR! [screams] | Why do humans treat kitchen appliances... [pause] LIKE SUDDEN ASSASSINS?! [sigh] | Subscribe right now... [pause] or I will toast your socks! [laughs]
