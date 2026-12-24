@@ -14,13 +14,12 @@
 === OWNER NOTES ===
 
 === LESSONS ===
-// updated: 2026-12-23T12:26:27Z
-- Prioritize 'weird things people do when they think nobody is watching' focused on solo domestic habits like fridges and mirrors, generating peak daily views.
-- Focus adulting scam scripts on rigid packaging or frustrating household chores rather than thin cling wraps, bottle seals, or furniture assembly.
-- Base awkward social scripts on internal guilt during public exits or verbal service glitches rather than silent physical gestures like conversation nodding.
-- Restrict spatial anxiety scripts to enclosed elevator settings instead of open hallway walks or waiting room chairs, which consistently stall at zero views.
-- Avoid absurd shower thoughts roasting daily consumption habits like drinking coffee, which consistently underperform channel view medians.
-- Title videos by pairing specific physical micro-frictions or secret private habits with dramatic extremes like 'Absolute Hell' or 'Total Madness'.
+// updated: 2026-12-24T12:34:45Z
+- Prioritize weird solo domestic habits and frustrating physical packaging scams as they consistently outperform other angles.
+- Restrict spatial anxiety scripts to enclosed elevator settings instead of open hallways or waiting rooms, which consistently stall at zero views.
+- Base awkward social scripts on internal panic during service interactions or public exits rather than distant door-holding gestures.
+- Avoid absurd shower thoughts roasting daily consumption habits like drinking coffee, which underperform channel medians.
+- Title videos by pairing specific physical micro-frictions or secret private habits with dramatic extremes like Absolute Hell or Total Madness.
 
 === VIDEO LOG ===
 --- video
@@ -552,3 +551,13 @@ title: Throwing Your Phone After Texting Is Total Madness #shorts
 angle: funny observations about how phones and texting ruined our brains
 hook: HITTING SEND AND THROWING YOUR PHONE LIKE A GRENADE IS TOTAL MADNESS?! [screams]
 lines: HITTING SEND AND THROWING YOUR PHONE LIKE A GRENADE IS TOTAL MADNESS?! [screams] | You press send... [pause] AND IMMEDIATELY LAUNCH THE DEVICE ACROSS THE ROOM! [groans] | You flip it face down... [pause] AS IF IT MIGHT BITE YOU! [screams] | Now you are pacing in circles... [pause] HYPERVENTILATING LIKE A CORNERED SQUIRREL! [sigh] | A notification dings... [pause] AND YOU JUMP OUT OF YOUR SKELETON! [screams] | You creep toward the bed... [pause] POKING IT WITH A STICK! [groans] | Why do humans treat pocket glass... [pause] LIKE RADIOACTIVE PLUTONIUM?! [sigh] | Subscribe right now... [pause] or I will throw your phone into a volcano! [laughs]
+
+--- video
+created: 2026-12-24T12:37:08Z
+id: 0Tsj93PZoAk
+publish: 2026-12-24T15:00:00Z
+when: 2026-12-24 16:00 (Africa/Tunis)
+title: Low Battery Percentage Panic Is Emotional Warfare #shorts
+angle: funny observations about how phones and texting ruined our brains
+hook: SEEING YOUR PHONE DROP TO ONE PERCENT IS EMOTIONAL WARFARE?! [screams]
+lines: SEEING YOUR PHONE DROP TO ONE PERCENT IS EMOTIONAL WARFARE?! [screams] | You stare at the blinking red icon... [pause] LIKE A DOOMSDAY CLOCK! [groans] | You dim your screen to absolute darkness... [pause] BRINDING YOUR FACE TO THE GLASS! [screams] | You start sprinting across the room... [pause] HUNTING FOR A WALL CHARGER LIKE A MADMAN! [groans] | Every step you take... [pause] YOU PRAY TO THE TECH GODS FOR TEN MORE SECONDS! [sigh] | Then it dies right before your eyes... [pause] AND YOU SHRIEKE IN PURE TERROR! [screams] | Why do humans tie their entire sanity... [pause] TO A LITHIUM BRICK?! [sigh] | Subscribe right now... [pause] or I will drain your phone battery to negative zero! [laughs]
