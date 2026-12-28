@@ -14,12 +14,12 @@
 === OWNER NOTES ===
 
 === LESSONS ===
-// updated: 2026-12-27T11:52:42Z
-- Focus scripts on high-stakes grocery store panics and physical packaging frustrations over digital subscriptions or repetitive chore routines.
-- Prioritize active solo domestic habits like checking empty fridges over passive appliance staring routines like watching microwaves or toasters.
-- Avoid spatial anxiety topics set in elevators, waiting rooms, or hallways, as they consistently generate near-zero view performance.
-- Focus phone anxiety scripts on live interactive triggers like typing bubbles rather than post-send physical reactions like tossing devices. (weak evidence)
-- Pair specific micro-frictions or secret private habits with extreme title modifiers like Absolute Hell or Total Madness.
+// updated: 2026-12-28T14:29:16Z
+- Focus scripts on high-stakes grocery panics and physical packaging frustrations over digital subscriptions or dish-washing routines.
+- Avoid setting scripts around passive spatial situations in elevators, hallways, or waiting rooms, which consistently result in near-zero views.
+- Prioritize active solo habits like repeatedly checking fridges over passive appliance-staring routines like watching microwaves or toasters.
+- Focus phone anxiety scripts on live interactive triggers like battery drain rather than post-send physical device tossing. (weak evidence)
+- Pair specific physical micro-frictions and private habits with extreme title modifiers like Absolute Hell or Total Madness.
 
 === VIDEO LOG ===
 --- video
@@ -631,3 +631,13 @@ title: Leaving Milk In The Cereal Aisle Is Total Madness #shorts
 angle: ridiculous things humans do at the grocery store or restaurants
 hook: LEAVING ICE CREAM IN THE CHIPS AISLE IS TOTAL MADNESS?! [screams]
 lines: LEAVING ICE CREAM IN THE CHIPS AISLE IS TOTAL MADNESS?! [screams] | You decide you do not want milk... [pause] SO YOU DUMP IT ON A SHELF! [groans] | Right next to the potato chips... [pause] A LIQUID PUDDLE OF COLD SHAME! [sigh] | You were ten feet from the fridge... [pause] BUT WALKING BACK WAS TOO HARD?! [screams] | Now a tub of frozen peas... [pause] IS SLOWLY DROWNING IN BAKERY! [groans] | You sprint away like a crime boss... [pause] PRETENDING YOU NEVER TOUCHED IT! [screams] | Why do humans turn grocery aisles... [pause] INTO AN ABANDONED WASTELAND?! [sigh] | Subscribe right now... [pause] or I will hide raw meat under your pillow! [laughs]
+
+--- video
+created: 2026-12-28T14:30:52Z
+id: mgTvOk2fFFs
+publish: 2026-12-28T15:00:00Z
+when: 2026-12-28 16:00 (Africa/Tunis)
+title: Eating Free Grocery Samples Is Total Madness #shorts
+angle: ridiculous things humans do at the grocery store or restaurants
+hook: CIRCLING THE GROCERY STORE FOR FREE SAMPLES IS TOTAL MADNESS?! [screams]
+lines: CIRCLING THE GROCERY STORE FOR FREE SAMPLES IS TOTAL MADNESS?! [screams] | You spot a tiny cup of cheese... [pause] AND SPRINT LIKE A CHEETAH! [groans] | You devour a single sausage bite... [pause] PRETENDING YOU WILL BUY THE BOX! [sigh] | Then you wear a fake hat... [pause] TO GET A SECOND FREE BITE! [screams] | You hover around the table... [pause] DROOLING LIKE A STARVING GOBLIN! [groans] | Why do humans trade their dignity... [pause] FOR THIRTY CENTS OF FREE HAM?! [sigh] | Subscribe right now... [pause] or I will steal all your free samples! [laughs]
