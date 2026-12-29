@@ -14,11 +14,11 @@
 === OWNER NOTES ===
 
 === LESSONS ===
-// updated: 2026-12-28T14:29:16Z
-- Focus scripts on high-stakes grocery panics and physical packaging frustrations over digital subscriptions or dish-washing routines.
+// updated: 2026-12-29T13:39:30Z
+- Focus scripts heavily on high-stakes grocery store panics over abstract restaurant requests or passive household dishwashing routines.
 - Avoid setting scripts around passive spatial situations in elevators, hallways, or waiting rooms, which consistently result in near-zero views.
-- Prioritize active solo habits like repeatedly checking fridges over passive appliance-staring routines like watching microwaves or toasters.
-- Focus phone anxiety scripts on live interactive triggers like battery drain rather than post-send physical device tossing. (weak evidence)
+- Prioritize active solo habits like repeatedly checking fridges or mirror arguments over passive appliance-staring routines like watching microwaves or toasters.
+- Focus phone anxiety scripts on live interactive triggers like battery drain over physical device tossing or phantom vibrations. (weak evidence)
 - Pair specific physical micro-frictions and private habits with extreme title modifiers like Absolute Hell or Total Madness.
 
 === VIDEO LOG ===
@@ -651,3 +651,13 @@ title: Staring At Three Dots Typing Is Emotional Warfare #shorts
 angle: funny observations about how phones and texting ruined our brains
 hook: WATCHING THREE LITTLE TYPING DOTS BOUNCE IS EMOTIONAL WARFARE?! [screams]
 lines: WATCHING THREE LITTLE TYPING DOTS BOUNCE IS EMOTIONAL WARFARE?! [screams] | They appear... [pause] AND YOUR ENTIRE LIFE STOPS DEAD IN ITS TRACKS! [groans] | The dots disappear... [pause] THEN THEY COME BACK AGAIN! [screams] | Are they writing a novel?! [pause] ARE THEY CALLING THE POLICE?! [sigh] | You stare at the glowing glass... [pause] AGING TEN YEARS IN TEN SECONDS! [groans] | Why do humans let three pixels... [pause] DICTATE THEIR MENTAL STABILITY?! [screams] | Subscribe right now... [pause] or I will delete your text history! [laughs]
+
+--- video
+created: 2026-12-29T13:41:42Z
+id: otOsmr611io
+publish: 2026-12-29T15:00:00Z
+when: 2026-12-29 16:00 (Africa/Tunis)
+title: Reaching Behind Grocery Shelves Is Total Madness #shorts
+angle: ridiculous things humans do at the grocery store or restaurants
+hook: REACHING TO THE VERY BACK OF A GROCERY SHELF IS TOTAL MADNESS?! [screams]
+lines: REACHING TO THE VERY BACK OF A GROCERY SHELF IS TOTAL MADNESS?! [screams] | You ignore thirty identical milk cartons... [pause] TO REACH THE SECRET BACK ONE! [groans] | You plunge your entire arm into cold darkness... [pause] RISKING PERMANENT FROSTBITE! [screams] | All for two extra days of expiration date?! [pause] ARE YOU A TIME TRAVELER?! [sigh] | You knock over three jars of pickles... [pause] SMASHING PRODUCE INTO THE ABYSS! [groans] | You crawl halfway into the display shelf... [pause] LOOKING LIKE A TRAPPED RACCOON! [screams] | Then you drink the entire carton... [pause] IN THE PARKING LOT ANYWAY! [sigh] | Subscribe right now... [pause] or I will hide all your food behind drywall! [laughs]
