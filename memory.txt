@@ -14,12 +14,12 @@
 === OWNER NOTES ===
 
 === LESSONS ===
-// updated: 2026-12-29T13:39:30Z
+// updated: 2026-12-30T12:55:39Z
 - Focus scripts heavily on high-stakes grocery store panics over abstract restaurant requests or passive household dishwashing routines.
-- Avoid setting scripts around passive spatial situations in elevators, hallways, or waiting rooms, which consistently result in near-zero views.
+- Avoid setting scripts around passive household chores like dishwashing or subscription fees, which consistently result in zero views.
 - Prioritize active solo habits like repeatedly checking fridges or mirror arguments over passive appliance-staring routines like watching microwaves or toasters.
-- Focus phone anxiety scripts on live interactive triggers like battery drain over physical device tossing or phantom vibrations. (weak evidence)
 - Pair specific physical micro-frictions and private habits with extreme title modifiers like Absolute Hell or Total Madness.
+- Focus phone anxiety scripts on live interactive triggers like battery drain over physical device tossing or phantom vibrations. (weak evidence)
 
 === VIDEO LOG ===
 --- video
@@ -661,3 +661,13 @@ title: Reaching Behind Grocery Shelves Is Total Madness #shorts
 angle: ridiculous things humans do at the grocery store or restaurants
 hook: REACHING TO THE VERY BACK OF A GROCERY SHELF IS TOTAL MADNESS?! [screams]
 lines: REACHING TO THE VERY BACK OF A GROCERY SHELF IS TOTAL MADNESS?! [screams] | You ignore thirty identical milk cartons... [pause] TO REACH THE SECRET BACK ONE! [groans] | You plunge your entire arm into cold darkness... [pause] RISKING PERMANENT FROSTBITE! [screams] | All for two extra days of expiration date?! [pause] ARE YOU A TIME TRAVELER?! [sigh] | You knock over three jars of pickles... [pause] SMASHING PRODUCE INTO THE ABYSS! [groans] | You crawl halfway into the display shelf... [pause] LOOKING LIKE A TRAPPED RACCOON! [screams] | Then you drink the entire carton... [pause] IN THE PARKING LOT ANYWAY! [sigh] | Subscribe right now... [pause] or I will hide all your food behind drywall! [laughs]
+
+--- video
+created: 2026-12-30T12:58:14Z
+id: Elt7hjCQfWw
+publish: 2026-12-30T15:00:00Z
+when: 2026-12-30 16:00 (Africa/Tunis)
+title: Unboxing Blister Packs With Scissors Is Absolute Hell #shorts
+angle: why adulting and modern daily routines are basically a giant scam
+hook: FIGHTING PLASTIC BLISTER PACKS WITH TEETH IS ABSOLUTE HELL?! [screams]
+lines: FIGHTING PLASTIC BLISTER PACKS WITH TEETH IS ABSOLUTE HELL?! [screams] | You are hacking at thick plastic... [pause] LIKE A DERANGED LUMBERJACK IN YOUR KITCHEN! [groans] | The edges are razor sharp... [pause] DRAWING BLOOD FOR A SINGLE PAIR OF BATTERIES?! [screams] | You use kitchen shears... [pause] BUT THE PLASTIC JUST BENDS AND LAUGHS AT YOU! [sigh] | Why do corporations wrap tiny objects... [pause] IN REINFORCED BULLETPROOF POLYMER ARMOR?! [screams] | You finally rip it open... [pause] AND THE PRODUCT FLIES UNDER THE FRIDGE FOREVER! [groans] | Why is simple adult living... [pause] AN OLYMPIC SPORT OF PLASTIC DESTRUCTION?! [sigh] | Subscribe right now... [pause] or I will weld your front door shut with bubble wrap! [laughs]
