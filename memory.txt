@@ -14,12 +14,12 @@
 === OWNER NOTES ===
 
 === LESSONS ===
-// updated: 2026-12-30T12:55:39Z
-- Focus scripts heavily on high-stakes grocery store panics over abstract restaurant requests or passive household dishwashing routines.
-- Avoid setting scripts around passive household chores like dishwashing or subscription fees, which consistently result in zero views.
-- Prioritize active solo habits like repeatedly checking fridges or mirror arguments over passive appliance-staring routines like watching microwaves or toasters.
-- Pair specific physical micro-frictions and private habits with extreme title modifiers like Absolute Hell or Total Madness.
-- Focus phone anxiety scripts on live interactive triggers like battery drain over physical device tossing or phantom vibrations. (weak evidence)
+// updated: 2026-12-31T13:14:00Z
+- Focus grocery scripts specifically on high-stakes time-pressured checkout panic rather than passive behaviors like inspecting fruit or abandoning items.
+- Prioritize secret solo habits performed when alone, such as checking empty fridges or midnight pantry raids, over passive public social awkwardness.
+- Avoid abstract adulting topics like paying subscription fees or unwritten waiting room seating rules, which consistently get zero views.
+- Pair specific physical micro-frictions and secret private routines with extreme title modifiers like Absolute Hell or Total Madness.
+- Focus phone scripts on real-time countdown triggers like dying battery over phantom vibrations or throwing devices. (weak evidence)
 
 === VIDEO LOG ===
 --- video
@@ -681,3 +681,13 @@ title: Self Checkout Unexpected Item Is Absolute Hell #shorts
 angle: ridiculous things humans do at the grocery store or restaurants
 hook: UNEXPECTED ITEM IN BAGGAGE AREA IS ABSOLUTE HELL?! [screams]
 lines: UNEXPECTED ITEM IN BAGGAGE AREA IS ABSOLUTE HELL?! [screams] | You scan one bag of chips... [pause] AND THE MACHINE CALLS THE POLICE! [groans] | A robotic voice screams at you... [pause] LIKE YOU BROUGHT A BOMB! [screams] | You lift your bag of lettuce... [pause] AND PROMPTLY AGONIZE IN TERROR! [sigh] | The red light flashes over your head... [pause] EXPOSING YOU TO EVERYONE! [groans] | An exhausted employee walks over... [pause] TO PRESS ONE BUTTON AND SAVE YOU! [screams] | Why do humans build robots... [pause] JUST TO HUMILIATE THEMSELVES OVER CUCUMBERS?! [sigh] | Subscribe right now... [pause] or I will lock your self checkout screen forever! [laughs]
+
+--- video
+created: 2026-12-31T13:16:15Z
+id: myqqfuyZa2M
+publish: 2026-12-31T15:00:00Z
+when: 2026-12-31 16:00 (Africa/Tunis)
+title: Grocery Cart Wheel Wobble Is Absolute Hell #shorts
+angle: ridiculous things humans do at the grocery store or restaurants
+hook: FIGHTING A GROCERY CART WITH ONE DEAD WHEEL IS ABSOLUTE HELL?! [screams]
+lines: FIGHTING A GROCERY CART WITH ONE DEAD WHEEL IS ABSOLUTE HELL?! [screams] | You grab a shiny metal basket... [pause] PUSHING IT DOWN THE AISLE LIKE A DRUNKEN TANK! [groans] | One front wheel spins wildly sideways... [pause] REFUSING TO MOVE FORWARD AT ALL! [screams] | You steer left but it charges right... [pause] SMASHING STRAIGHT INTO A PYRAMID OF BAKED BEANS! [sigh] | You drag the bucking metal beast across the floor... [pause] SCREECHING LIKE A DYING WHALE! [groans] | Why do humans pretend steering a broken cart... [pause] IS AN OLYMPIC SPORT?! [screams] | Subscribe right now... [pause] or I will weld your shopping cart to the floor! [laughs]
