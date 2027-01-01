@@ -14,12 +14,12 @@
 === OWNER NOTES ===
 
 === LESSONS ===
-// updated: 2026-12-31T13:14:00Z
-- Focus grocery scripts specifically on high-stakes time-pressured checkout panic rather than passive behaviors like inspecting fruit or abandoning items.
-- Prioritize secret solo habits performed when alone, such as checking empty fridges or midnight pantry raids, over passive public social awkwardness.
-- Avoid abstract adulting topics like paying subscription fees or unwritten waiting room seating rules, which consistently get zero views.
-- Pair specific physical micro-frictions and secret private routines with extreme title modifiers like Absolute Hell or Total Madness.
-- Focus phone scripts on real-time countdown triggers like dying battery over phantom vibrations or throwing devices. (weak evidence)
+// updated: 2027-01-01T13:45:40Z
+- Focus grocery scripts on active high-stakes chaos like bagging panic or sample hunting rather than passive fruit inspecting or item abandoning.
+- Prioritize secret solo routines like midnight pantry raids and empty fridge checks over passive public social awkwardness.
+- Avoid abstract adulting topics like paying subscription fees or seating rules, favoring tangible physical micro-frictions like opening blister packaging.
+- Pair physical micro-frictions and secret solo routines with extreme title modifiers like Absolute Hell or Total Madness.
+- Focus phone scripts on real-time waiting triggers like typing indicators or dying batteries over phantom pocket vibrations. (weak evidence)
 
 === VIDEO LOG ===
 --- video
@@ -701,3 +701,13 @@ title: Leaving Grocery Cart In The Parking Lot Is Absolute Hell #shorts
 angle: ridiculous things humans do at the grocery store or restaurants
 hook: ABANDONING YOUR CART IN A PARKING SPACE IS ABSOLUTE HELL?! [screams]
 lines: ABANDONING YOUR CART IN A PARKING SPACE IS ABSOLUTE HELL?! [screams] | You leave the metal beast... [pause] SITTING RIGHT IN THE MIDDLE OF A SPOT! [groans] | Ten feet from the corral... [pause] BUT WALKING WAS TOO MUCH WORK?! [screams] | Now a luxury sedan is trapped... [pause] ABOUT TO RAM THE WHEEL! [sigh] | You sprint away like a coward... [pause] PRETENDING YOU NEVER SAW IT! [groans] | Why do humans weaponize shopping carts... [pause] AGAINST INNOCENT BUMPERS?! [screams] | Subscribe right now... [pause] or I will weld your car to a shopping cart! [laughs]
+
+--- video
+created: 2027-01-01T13:48:34Z
+id: QtzJ1tn5GdU
+publish: 2027-01-01T15:00:00Z
+when: 2027-01-01 16:00 (Africa/Tunis)
+title: Staring At Drive Thru Menus Is Absolute Hell #shorts
+angle: ridiculous things humans do at the grocery store or restaurants
+hook: STARING AT THE DRIVE THRU MENU LIKE AN ANCIENT PUZZLE IS ABSOLUTE HELL?!
+lines: STARING AT THE DRIVE THRU MENU LIKE AN ANCIENT PUZZLE IS ABSOLUTE HELL?! | You drove here for one specific cheeseburger... [pause] BUT NOW YOU HAVE AMNESIA! | You sit in your idling car... [pause] PANICKING WHILE THE ENGINE REVS! [screams] | A line of ten angry cars forms behind you... [pause] HONKING FOR BLOOD! [groans] | A crackly robot voice screams from the box... [pause] DEMANDING YOUR DECISION! [screams] | You panic and order twelve chicken nuggets... [pause] THAT YOU DO NOT EVEN WANT! [sigh] | Why do humans treat drive-thru menus... [pause] LIKE AN EIGHTH GRADE MATH TEST?! [groans] | Subscribe right now... [pause] or I will order fifty raw onions at your window! [laughs]
