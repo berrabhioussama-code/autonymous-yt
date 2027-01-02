@@ -14,8 +14,8 @@
 === OWNER NOTES ===
 
 === LESSONS ===
-// updated: 2027-01-01T13:45:40Z
-- Focus grocery scripts on active high-stakes chaos like bagging panic or sample hunting rather than passive fruit inspecting or item abandoning.
+// updated: 2027-01-02T12:21:54Z
+- Focus grocery scripts on active high-stakes chaos like bagging panic, cart wobbling, or sample hunting rather than passive item abandonment.
 - Prioritize secret solo routines like midnight pantry raids and empty fridge checks over passive public social awkwardness.
 - Avoid abstract adulting topics like paying subscription fees or seating rules, favoring tangible physical micro-frictions like opening blister packaging.
 - Pair physical micro-frictions and secret solo routines with extreme title modifiers like Absolute Hell or Total Madness.
@@ -711,3 +711,13 @@ title: Staring At Drive Thru Menus Is Absolute Hell #shorts
 angle: ridiculous things humans do at the grocery store or restaurants
 hook: STARING AT THE DRIVE THRU MENU LIKE AN ANCIENT PUZZLE IS ABSOLUTE HELL?!
 lines: STARING AT THE DRIVE THRU MENU LIKE AN ANCIENT PUZZLE IS ABSOLUTE HELL?! | You drove here for one specific cheeseburger... [pause] BUT NOW YOU HAVE AMNESIA! | You sit in your idling car... [pause] PANICKING WHILE THE ENGINE REVS! [screams] | A line of ten angry cars forms behind you... [pause] HONKING FOR BLOOD! [groans] | A crackly robot voice screams from the box... [pause] DEMANDING YOUR DECISION! [screams] | You panic and order twelve chicken nuggets... [pause] THAT YOU DO NOT EVEN WANT! [sigh] | Why do humans treat drive-thru menus... [pause] LIKE AN EIGHTH GRADE MATH TEST?! [groans] | Subscribe right now... [pause] or I will order fifty raw onions at your window! [laughs]
+
+--- video
+created: 2027-01-02T12:24:48Z
+id: w6ALqgcHO1Q
+publish: 2027-01-02T15:00:00Z
+when: 2027-01-02 16:00 (Africa/Tunis)
+title: Nodding When You Cannot Hear Someone Is Absolute Hell #shorts
+angle: awkward social situations everyone secretly pretends are normal
+hook: NODDING AND LAUGHING WHEN YOU CANNOT HEAR SOMEONE IS ABSOLUTE HELL?! [screams]
+lines: NODDING AND LAUGHING WHEN YOU CANNOT HEAR SOMEONE IS ABSOLUTE HELL?! [screams] | A human mumbles in a loud room... [pause] AND YOU MISS IT ENTIRELY! [groans] | You ask what twice... [pause] BUT A THIRD WHAT IS SOCIAL SUICIDE! [screams] | So you smile wide... [pause] AND GIVE A CONFIDENT ENTHUSIASTIC NOD! [sigh] | What if they just told you... [pause] THEIR CAT EXPLODED TODAY?! [screams] | You just giggled at tragic news... [pause] LIKE A DERANGED VILLAIN! [groans] | Why do humans pretend fake agreement... [pause] CAN COVER UP TOTAL DEAFNESS?! [sigh] | Subscribe right now... [pause] or I will whisper your deepest secrets! [laughs]
